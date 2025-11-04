@@ -1,0 +1,41 @@
+{
+  "name": "edge-trigger",
+  "version": "1.0.0",
+  "description": "A lightweight and versatile library designed to transform standard Node.js functions into deploy-ready bundles for various edge computing platforms, including Cloudflare Workers and Vercel Edge Functions. Optimize your serverless applications with seamless integration and efficient deployment.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test/test.js",
+    "example": "node example.js"
+  },
+  "keywords": [
+    "edge",
+    "cloudflare",
+    "vercel",
+    "workers",
+    "serverless",
+    "esbuild",
+    "node.js",
+    "javascript",
+    "typescript",
+    "deployment",
+    "functions",
+    "lambda",
+    "cdn",
+    "performance",
+    "developer tools",
+    "utility",
+    "bundler"
+  ],
+  "author": "Leumas Tech LLC",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.23.0"
+  },
+  "files": [
+    "index.js",
+    "src/",
+    "index.d.ts",
+    "example.js"
+  ]
+}

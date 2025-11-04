@@ -1,0 +1,12 @@
+# Tests
+/test
+
+# Examples
+/example.js
+
+# Source files (if dist is the main entry)
+/src
+
+# Config files
+.gitignore
+.npmignore
